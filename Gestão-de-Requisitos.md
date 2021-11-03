@@ -8,7 +8,7 @@ Para inserir um requisito, você deve ir no menu "**Gestão de Requisitos**" > "
 * Projeto: aqui você faz o link entre o requisito e o projeto criado no menu "**Projetos**" > "**Inserir Novo Projeto**";
 * Prioridade: neste campo é preenchido a prioridade do requisito. Você deve cadastrar as prioridades dos requisitos previamente no menu "Gestão de Requisitos" > "Inserir Prioridade de Requisito";
 * Status: neste campo vai o status do requisito, ou seja, se ele está em desenvolvimento, em análise ou entregue. Você deve cadastrar previamente os status dos requisitos no menu "**Gestão de Requisitos**" > "**Inserir Status de Requisito**";
-* Risco: o risco do requisito é preenchido aqui. Você deve cadastrar previamente os riscos dos requisitos no menu "Gestão de Requisitos" > "Inserir Risco de Requisito"; 
+* Risco: o risco do requisito é preenchido aqui. Você deve cadastrar previamente os riscos dos requisitos no menu "**Gestão de Requisitos**" > "**Inserir Risco de Requisito**"; 
 * URL do repositório: aqui você pode preencher o repositório que está hospedado o código-fonte, por exemplo, github. Você deve começar a preencher a url com `http://` ou `https://`;
 * URL do JIRA: caso você use o Jira, você pode colocar o link do card do requisito aqui. Você deve começar a preencher a url com `http://` ou `https://`;
 * Motivo do Requisito: neste campo, você pode preencher um resumo sobre o principal motivo do requisito, ou seja, a dor que o requisito irá resolver para o usuário;
