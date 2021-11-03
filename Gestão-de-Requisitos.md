@@ -22,5 +22,5 @@ Ao terminar o preenchimento do formulário, você deve acionar o botão "Cadastr
 
 Para visualizar os requisitos cadastrados, você pode acessar no menu "**Gestão de Requisitos**" > "**Listar Requisitos**". Nesta página é possível fazer a edição, exportar csv, excluir e visualizar com mais detalhes os requisitos.
 
-A plataforma permite que você insira as prioridades dos requisitos, status dos requisitos e risco dos requisitos. Para isso, é só acessar o menu "**Gestão de Requisitos**" e acessar as opções "**Listar Prioridade de Requisito**", "**Listar Status de Requisito**" ou "**Listar Risco de Requisitos**", respectivamente".
+A plataforma permite que você insira as prioridades dos requisitos, status dos requisitos e risco dos requisitos. Para isso, é só acessar o menu "**Gestão de Requisitos**" e acessar as opções "**Listar Prioridade de Requisito**", "**Listar Status de Requisito**" ou "**Listar Risco de Requisitos**", respectivamente.
 
