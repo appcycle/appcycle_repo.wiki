@@ -6,7 +6,7 @@ Para inserir um requisito, você deve ir no menu "**Gestão de Requisitos**" > "
 * Responsável pelo desenvolvimento: aqui é inserido o DEV responsável pelo desenvolvimento do requisito;
 * Story Points: story points do requisito;
 * Projeto: aqui você faz o link entre o requisito e o projeto criado no menu "**Projetos**" > "**Inserir Novo Projeto**";
-* Prioridade: neste campo é preenchido a prioridade do requisito. Você deve cadastrar as prioridades dos requisitos previamente no menu "Gestão de Requisitos" > "Inserir Prioridade de Requisito";
+* Prioridade: neste campo é preenchido a prioridade do requisito. Você deve cadastrar as prioridades dos requisitos previamente no menu "**Gestão de Requisitos**" > "**Inserir Prioridade de Requisito**";
 * Status: neste campo vai o status do requisito, ou seja, se ele está em desenvolvimento, em análise ou entregue. Você deve cadastrar previamente os status dos requisitos no menu "**Gestão de Requisitos**" > "**Inserir Status de Requisito**";
 * Risco: o risco do requisito é preenchido aqui. Você deve cadastrar previamente os riscos dos requisitos no menu "**Gestão de Requisitos**" > "**Inserir Risco de Requisito**"; 
 * URL do repositório: aqui você pode preencher o repositório que está hospedado o código-fonte, por exemplo, github. Você deve começar a preencher a url com `http://` ou `https://`;
