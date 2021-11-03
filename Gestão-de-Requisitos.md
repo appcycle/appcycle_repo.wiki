@@ -1,6 +1,6 @@
 A página de Gestão de Requisitos é o coração do AppCycle! É aqui que você terá a visão do ciclo de vida dos requisitos do software que você está desenvolvendo. 
 
-Para inserir um requisito, você deve ir no menu "**Gestão de Requisitos**" > "**Inserir Requisito**". Os para preenchimento são:
+Para inserir um requisito, você deve ir no menu "**Gestão de Requisitos**" > "**Inserir Requisito**". Os campos para preenchimento são:
 * Código do requisito: aqui você preenche o código do requisito para identificá-lo na plataforma;
 * Nome do requisito: o nome do requisito é preenchido aqui;
 * Responsável pelo desenvolvimento: aqui é inserido o DEV responsável pelo desenvolvimento do requisito;
