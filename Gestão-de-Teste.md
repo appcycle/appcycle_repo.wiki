@@ -1,0 +1,5 @@
+Com o AppCycle também é possível fazer a gestão de testes de software. Para tanto você deve acessar o menu **Gestão de Testes**. 
+
+Na página **Gestão de Testes** > **Inserir Caso de Teste** você adiciona os casos de testes. Os campos são "Código do Caso de Testes", "Nome do Caso de Teste", "Requisito Associado", "Status do Caso de Teste", "Prioridade", "Objetivo do Teste", "Caso de Teste", "Resultados Esperados", "Carregar Documento", "Automatizado". No campo "Requisito Associado", é possível atrelar um determinado requisito ao caso de teste criado. Em "Carregar Documento" você pode fazer o upload de alguma documentação auxiliar. No campo "Automatizado" você pode fazer um _check_ se o cenário do caso de teste é automatizado ou não. Ao acionar o botão "Cadastrar", o caso de testes é salvo.
+
+Na página **Gestão de Testes** > **Listar Caso de Teste** é listado os casos de testes armazenados no sistema. É possível também fazer a busca por caso de testes e baixar via CSV, para assim, exportar para sua ferramenta favorita. 
