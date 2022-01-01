@@ -4,4 +4,4 @@ O AppCycle é uma ferramenta opensource desenvolvido em Django para fazer a gest
 
 Com o AppCycle é possível fazer a **Gestão de Requisitos**, **Gestão de Caso de Teste**, **Gestão de Bugs** e **Gestão de Projetos**. Permitindo, dessa forma, uma melhor gestão de requisitos. 
 
-Para mais detalhes, acesse nossa página. O link está abaixo. 
+Para mais detalhes, acesse o link que está logo abaixo. 
